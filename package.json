@@ -1,7 +1,7 @@
 {
   "name": "n8n-nodes-huggingface-space",
-  "version": "1.1.0",
-  "description": "Run inference on any Hugging Face Gradio Space from n8n \u2014 curated catalog with fallbacks, Custom Space mode, and Catalog Overlay so you can prepend your own private model forks without forking the node.",
+  "version": "1.2.0",
+  "description": "Run inference on any Hugging Face Gradio Space from n8n — curated catalog with fallbacks, Custom Space mode, and Catalog Overlay so you can prepend your own private model forks without forking the node.",
   "keywords": [
     "n8n-community-node-package",
     "n8n",
